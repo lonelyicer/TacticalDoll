@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Jobs>
+    <Job identifier="tacticaldoll"
+         allowalways="true" minkarma="0"
+         CampaignSetupUIOrder="0"
+         uicolor="0.83,0.89,0.35"
+         vitalitymodifier="0"
+         pricemultiplier="1.3"
+         idlebehavior="StayInHull">
+        <Jobicon>
+            <sprite texture="%ModDir%/Content/UI/IconsAtlas.png" sourcerect="0,0,128,128" origin="0.5,0.5"/>
+        </Jobicon>
+        <JobiconSmall>
+            <sprite texture="%ModDir%/Content/UI/IconsAtlas.png" sourcerect="0,128,28,28" origin="0.5,0.5"/>
+        </JobiconSmall>
+        <Skills>
+            <Skill identifier="weapons" level="50,60" pvplevel="55" />
+            <Skill identifier="mechanical" level="20,30" pvplevel="55" />
+            <Skill identifier="electrical" level="20,30" pvplevel="55"/>
+            <Skill identifier="medical" level="20,30" pvplevel="55" />
+            <Skill identifier="helm" level="10,20" pvplevel="55"/>
+        </Skills>
+        <ItemSet>
+            <Item identifier="idcard" equip="true" showpreview="false"/>
+            <Item identifier="assistantclothes" identifierteam2="separatistcommoner1" equip="true" outfit="true"/>
+            <Item identifier="headset" equip="true" showpreview="false"/>
+            <Item identifier="stunbaton">
+                <Item identifier="batterycell" showpreview="false"/>
+            </Item>
+            <Item identifier="revolver" equip="false">
+                <Item identifier="revolverround" />
+                <Item identifier="revolverround" />
+                <Item identifier="revolverround" />
+                <Item identifier="revolverround" />
+                <Item identifier="revolverround" />
+                <Item identifier="revolverround" />
+            </Item>
+            <Item identifier="neuralcore" equip="true"/>
+        </ItemSet>
+        <AutonomousObjectives>
+            <Order identifier="fightintruders" prioritymodifier="1"/>
+            <Order identifier="rescue" prioritymodifier="1"/>
+            <Order identifier="extinguishfires" prioritymodifier ="0.75"/>
+            <Order identifier="inspectnoises" prioritymodifier="0.5" />
+            <Order identifier="operatereactor" option="powerup" prioritymodifier="0.2"/>
+            <Order identifier="fixleaks" prioritymodifier="0.1"/>
+        </AutonomousObjectives>
+        <AppropriateOrders>
+            <Order identifier="operateweapons"/>
+            <Order identifier="fightintruders"/>
+        </AppropriateOrders>
+    </Job>
+</Jobs>

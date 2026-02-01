@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+    <!--  Jobs  -->
+    <jobname.tacticaldoll>Tactical Doll</jobname.tacticaldoll>
+    <jobdescription.captain>A Tactical Doll, also called T-Doll, is any Doll that is fit for field combat.</jobdescription.captain>
+    <talentname.tacticaldoll>Tactical Doll</talentname.tacticaldoll>
+    <talentdescription.tacticaldoll>Clearly, you are a Tactical Doll. Your body does not follow human biology. You can withstand water pressure at depths of up to 3,000 meters, do not bleed, and do not require oxygen. Skinwalker parasites are unable to infect your synthetic body. However, EMP exposure will cause severe damage to your systems.</talentdescription.tacticaldoll>
+    <afflictiondescription.tacticaldoll>Synthetic humanoid construct with non-biological systems. Pressure-resistant up to 3,000 meters depth. Does not bleed and requires no oxygen. Incompatible with human medical treatments. Vulnerable to electromagnetic interference.</afflictiondescription.tacticaldoll>
+    <!--  Afflictions  -->
+    <afflictionName.surfacetissuedamage>Surface Tissue Damage</afflictionName.surfacetissuedamage>
+    <afflictiondescription.surfacetissuedamage.low>Minor damage to the synthetic outer layer. Some cosmetic imperfections visible.</afflictiondescription.surfacetissuedamage.low>
+    <afflictiondescription.surfacetissuedamage>Significant damage to the synthetic tissue. Visible tears and fluid leaks present. Requires repair.</afflictiondescription.surfacetissuedamage>
+    <afflictionCauseOfDeath.surfacetissuedamage>Died of extensive surface damage</afflictionCauseOfDeath.surfacetissuedamage>
+    <afflictionCauseOfDeathSelf.surfacetissuedamage>Your surface systems have sustained critical damage.</afflictionCauseOfDeathSelf.surfacetissuedamage>
+    <afflictionName.structuraldamage>Structural Damage</afflictionName.structuraldamage>
+    <afflictiondescription.structuraldamage.low>Minor stress fractures detected in internal framework. Mobility slightly impaired.</afflictiondescription.structuraldamage.low>
+    <afflictiondescription.structuraldamage>Severe damage to internal structure. Framework integrity compromised. Motor functions significantly degraded.</afflictiondescription.structuraldamage>
+    <afflictionCauseOfDeath.structuraldamage>Died of critical structural failure</afflictionCauseOfDeath.structuraldamage>
+    <afflictionCauseOfDeathSelf.structuraldamage>Your core structure has suffered catastrophic failure.</afflictionCauseOfDeathSelf.structuraldamage>
+    <afflictionName.empdisruption>EMP Disruption</afflictionName.empdisruption>
+    <afflictiondescription.empdisruption.low>Minor electromagnetic interference detected. Some processing delays experienced.</afflictiondescription.empdisruption.low>
+    <afflictiondescription.empdisruption.medium>Moderate EMP interference disrupting internal systems. Skill processing and motor control degraded.</afflictiondescription.empdisruption.medium>
+    <afflictiondescription.empdisruption>Severe electromagnetic disruption. Critical systems malfunctioning.</afflictiondescription.empdisruption>
+    <afflictionName.neuraldisconnect>Neural Disconnect</afflictionName.neuraldisconnect>
+    <afflictiondescription.neuraldisconnect>Loss of neural synchronization causes impaired cognitive functions.</afflictiondescription.neuraldisconnect>
+    <afflictionName.basicbattlecontract>Basic Battle Contract</afflictionName.basicbattlecontract>
+    <afflictiondescription.basicbattlecontract>Enhanced combat capabilities from battle contract.</afflictiondescription.basicbattlecontract>
+    <!-- Items -->
+    <entityname.bodymaintenanceliquid>Body Maintenance Liquid</entityname.bodymaintenanceliquid>
+    <entitydescription.bodymaintenanceliquid>A specialized synthetic fluid designed to repair surface tissue damage on Tactical Dolls. Apply directly to damaged areas for optimal results.</entitydescription.bodymaintenanceliquid>
+    <entityname.repairkit>Repair Kit</entityname.repairkit>
+    <entitydescription.repairkit>An advanced repair kit containing nanomachines that can repair internal structural damage on Tactical Dolls. The nanomachines spread throughout the body to gradually restore damaged components.</entitydescription.repairkit>
+    <entityname.neuralcore>Neural Core</entityname.neuralcore>
+    <entitydescription.neuralcore>The core processor of tactical dolls, enabling them to load combat contracts and enhance their combat capabilities.</entitydescription.neuralcore>
+    <entityname.basicbattlecontract>Basic Battle Contract</entityname.basicbattlecontract>
+    <entitydescription.basicbattlecontract>A basic contract material that enhances tactical doll combat capabilities when loaded into a neural core.</entitydescription.basicbattlecontract>
+</infotexts>

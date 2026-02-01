@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <contentpackage name="TacticalDoll" modversion="0.1.0-alpha.2" corepackage="false" steamworkshopid="3655886847">
+    <!-- Text -->
+    <Text file="%ModDir%/Content/Texts/English/English.xml"/>
+    <Text file="%ModDir%/Content/Texts/SimplifiedChinese/SimplifiedChinese.xml"/>
+    <!-- Job -->
+    <Jobs file="%ModDir%/Content/Jobs.xml"/>
+    <Afflictions file="%ModDir%/Content/Talents/TacticalDoll/AfflictionsTacticalDoll.xml"/>
+    <Talents file="%ModDir%/Content/Talents/TacticalDoll/TalentsTacticalDoll.xml"/>
+    <TalentTrees file="%ModDir%/Content/Talents/TalentTrees.xml"/>
+    <!-- Item -->
+    <Item file="%ModDir%/Content/Items/Medical/medical.xml"/>
+    <Item file="%ModDir%/Content/Items/Genetic/genetic.xml"/>
+    <!-- Affliction -->
+    <Afflictions file="%ModDir%/Content/Afflictions.xml"/>
+    <Afflictions file="%ModDir%/Content/AfflictionsContractMaterial.xml"/>
+    <!-- Event -->
+    <!-- Npc -->
+    <!-- Particle -->
+</contentpackage>

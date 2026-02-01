@@ -1,0 +1,6 @@
+<Project>
+    <PropertyGroup>
+        <ModDeployDir>D:\SteamLibrary\steamapps\common\Barotrauma\LocalMods\TacticalDoll\</ModDeployDir>
+        <AssemblyName>TacticalDoll</AssemblyName>
+    </PropertyGroup>
+</Project>

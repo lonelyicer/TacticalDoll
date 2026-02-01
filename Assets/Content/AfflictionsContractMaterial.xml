@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Afflictions>
+    <Affliction
+            identifier="basicbattlecontract"
+            name="Basic Battle Contract"
+            description="Enhanced combat capabilities from battle contract."
+            type="buff"
+            isbuff="true"
+            limbspecific="false"
+            maxstrength="100"
+            showiconthreshold="1"
+            hideiconafterdelay="true">
+        <Description
+                textidentifier="afflictiondescription.basicbattlecontract"
+                minstrength="0"
+                maxstrength="100"/>
+        <Effect
+                minstrength="0"
+                maxstrength="100"
+                resistancefor="gunshotwound"
+                minresistance="0.1"
+                maxresistance="0.3">
+            <StatValue stattype="AttackMultiplier" minvalue="0.05" maxvalue="0.15" />
+            <StatValue stattype="WeaponsSkillBonus" minvalue="5" maxvalue="15" />
+        </Effect>
+        <Icon texture="Content/UI/MainIconsAtlas.png" sourcerect="256,896,128,128" color="128,0,128,128" origin="0,0"/>
+    </Affliction>
+</Afflictions>

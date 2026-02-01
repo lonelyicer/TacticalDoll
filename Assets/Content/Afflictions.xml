@@ -1,0 +1,222 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Afflictions>
+    <Affliction
+            identifier="surfacetissuedamage"
+            name="Surface Tissue Damage"
+            description="The synthetic tissue shows visible damage patterns and minor fluid leaks."
+            type="tacticaldolldamage"
+            causeofdeathdescription="Died of extensive surface damage"
+            selfcauseofdeathdescription="Your surface systems have sustained critical damage."
+            limbspecific="true"
+            maxstrength="200"
+            damageoverlayalpha="1.5"
+            showiconthreshold="1"
+            showicontoothersthreshold="10"
+            treatmentthreshold="15"
+            healableinmedicalclinic="true">
+        <Description
+                textidentifier="afflictiondescription.surfacetissuedamage.low"
+                minstrength="0"
+                maxstrength="40"/>
+        <Description
+                textidentifier="afflictiondescription.surfacetissuedamage"
+                minstrength="40"
+                maxstrength="200"/>
+        <Effect
+                minstrength="0"
+                maxstrength="200"
+                multiplybymaxvitality="true"
+                minvitalitydecrease="0"
+                maxvitalitydecrease="0.8">
+            <MinBodyTint>0,0,0,0</MinBodyTint>
+            <MaxBodyTint>100,80,80,40</MaxBodyTint>
+        </Effect>
+        <Icon texture="%ModDir%/Content/UI/IconsAtlas.png" sourcerect="384,0,128,128" color="180,120,60,255" origin="0,0"/>
+    </Affliction>
+
+    <Affliction
+            identifier="structuraldamage"
+            name="Structural Damage"
+            description="Internal framework compromised. Motor functions affected."
+            type="tacticaldolldamage"
+            causeofdeathdescription="Died of critical structural failure"
+            selfcauseofdeathdescription="Your core structure has suffered catastrophic failure."
+            limbspecific="true"
+            maxstrength="200"
+            damageoverlayalpha="0.3"
+            showiconthreshold="1"
+            showicontoothersthreshold="15"
+            treatmentthreshold="20"
+            healableinmedicalclinic="true">
+        <Description
+                textidentifier="afflictiondescription.structuraldamage.low"
+                minstrength="0"
+                maxstrength="50"/>
+        <Description
+                textidentifier="afflictiondescription.structuraldamage"
+                minstrength="50"
+                maxstrength="200"/>
+        <Effect
+                minstrength="0"
+                maxstrength="50"
+                multiplybymaxvitality="true"
+                minvitalitydecrease="0"
+                maxvitalitydecrease="0.5"
+                minspeedmultiplier="1.0"
+                maxspeedmultiplier="0.95">
+        </Effect>
+        <Effect
+                minstrength="50"
+                maxstrength="120"
+                multiplybymaxvitality="true"
+                minvitalitydecrease="0.5"
+                maxvitalitydecrease="1.2"
+                minspeedmultiplier="0.95"
+                maxspeedmultiplier="0.8">
+        </Effect>
+        <Effect
+                minstrength="120"
+                maxstrength="200"
+                multiplybymaxvitality="true"
+                minvitalitydecrease="1.2"
+                maxvitalitydecrease="2.0"
+                minspeedmultiplier="0.8"
+                maxspeedmultiplier="0.6"
+                minscreenblur="0"
+                maxscreenblur="0.1">
+        </Effect>
+        <Icon texture="%ModDir%/Content/UI/IconsAtlas.png" sourcerect="256,0,128,128" color="195,100,60,255" origin="0,0"/>
+    </Affliction>
+
+    <Affliction
+            identifier="empdisruption"
+            name="EMP Disruption"
+            description="Electromagnetic interference is disrupting internal systems. Processing and motor functions impaired."
+            type="emp"
+            isbuff="false"
+            limbspecific="false"
+            indicatorlimb="Torso"
+            maxstrength="100"
+            showbarinhealthmenu="true"
+            showiconthreshold="1"
+            showicontoothersthreshold="10"
+            damageoverlayalpha="0"
+            healableinmedicalclinic="false">
+        <Description
+                textidentifier="afflictiondescription.empdisruption.low"
+                minstrength="0"
+                maxstrength="30"/>
+        <Description
+                textidentifier="afflictiondescription.empdisruption.medium"
+                minstrength="30"
+                maxstrength="70"/>
+        <Description
+                textidentifier="afflictiondescription.empdisruption"
+                minstrength="70"
+                maxstrength="100"/>
+        <Effect
+                minstrength="0"
+                maxstrength="30"
+                strengthchange="-0.1">
+            <StatValue stattype="ElectricalSkillBonus" minvalue="0" maxvalue="-15" />
+            <StatValue stattype="MechanicalSkillBonus" minvalue="0" maxvalue="-15" />
+            <StatValue stattype="MedicalSkillBonus" minvalue="0" maxvalue="-10" />
+            <StatValue stattype="WeaponsSkillBonus" minvalue="0" maxvalue="-10" />
+            <StatValue stattype="RepairSpeed" minvalue="0" maxvalue="-0.15" />
+            <StatValue stattype="ElectricalRepairSpeed" minvalue="0" maxvalue="-0.2" />
+            <StatValue stattype="MechanicalRepairSpeed" minvalue="0" maxvalue="-0.15" />
+            <MinScreenDistort>0</MinScreenDistort>
+            <MaxScreenDistort>0.02</MaxScreenDistort>
+        </Effect>
+        <Effect
+                minstrength="30"
+                maxstrength="70"
+                strengthchange="-0.5">
+            <StatValue stattype="ElectricalSkillBonus" minvalue="-15" maxvalue="-35" />
+            <StatValue stattype="MechanicalSkillBonus" minvalue="-15" maxvalue="-35" />
+            <StatValue stattype="MedicalSkillBonus" minvalue="-10" maxvalue="-25" />
+            <StatValue stattype="WeaponsSkillBonus" minvalue="-10" maxvalue="-25" />
+            <StatValue stattype="HelmSkillBonus" minvalue="0" maxvalue="-20" />
+            <StatValue stattype="RepairSpeed" minvalue="-0.15" maxvalue="-0.35" />
+            <StatValue stattype="ElectricalRepairSpeed" minvalue="-0.2" maxvalue="-0.45" />
+            <StatValue stattype="MechanicalRepairSpeed" minvalue="-0.15" maxvalue="-0.35" />
+            <MinSpeedMultiplier>1.0</MinSpeedMultiplier>
+            <MaxSpeedMultiplier>0.9</MaxSpeedMultiplier>
+            <MinScreenDistort>0.02</MinScreenDistort>
+            <MaxScreenDistort>0.08</MaxScreenDistort>
+            <MinChromaticAberration>0</MinChromaticAberration>
+            <MaxChromaticAberration>30</MaxChromaticAberration>
+        </Effect>
+        <Effect
+                minstrength="70"
+                maxstrength="100"
+                strengthchange="-1">
+            <StatValue stattype="ElectricalSkillBonus" minvalue="-35" maxvalue="-60" />
+            <StatValue stattype="MechanicalSkillBonus" minvalue="-35" maxvalue="-60" />
+            <StatValue stattype="MedicalSkillBonus" minvalue="-25" maxvalue="-45" />
+            <StatValue stattype="WeaponsSkillBonus" minvalue="-25" maxvalue="-45" />
+            <StatValue stattype="HelmSkillBonus" minvalue="-20" maxvalue="-40" />
+            <StatValue stattype="RepairSpeed" minvalue="-0.35" maxvalue="-0.6" />
+            <StatValue stattype="ElectricalRepairSpeed" minvalue="-0.45" maxvalue="-0.7" />
+            <StatValue stattype="MechanicalRepairSpeed" minvalue="-0.35" maxvalue="-0.6" />
+            <StatValue stattype="FabricationSpeed" minvalue="-0.2" maxvalue="-0.4" />
+            <MinSpeedMultiplier>0.9</MinSpeedMultiplier>
+            <MaxSpeedMultiplier>0.7</MaxSpeedMultiplier>
+            <MinScreenDistort>0.08</MinScreenDistort>
+            <MaxScreenDistort>0.15</MaxScreenDistort>
+            <MinChromaticAberration>30</MinChromaticAberration>
+            <MaxChromaticAberration>80</MaxChromaticAberration>
+            <MinScreenBlur>0</MinScreenBlur>
+            <MaxScreenBlur>0.1</MaxScreenBlur>
+        </Effect>
+        <Icon texture="%ModDir%/Content/UI/IconsAtlas.png" sourcerect="384,128,128,128" color="100,180,255,255" origin="0,0"/>
+    </Affliction>
+
+    <Affliction
+            identifier="neuraldisconnect"
+            name="Neural Disconnect"
+            description="Loss of neural synchronization causes impaired cognitive functions."
+            type="tacticaldolldamage"
+            causeofdeathdescription="Died of neural disconnect"
+            selfcauseofdeathdescription="Your neural connection was severed."
+            limbspecific="false"
+            maxstrength="50"
+            showiconthreshold="1"
+            showicontoothersthreshold="5"
+            treatmentthreshold="10"
+            healableinmedicalclinic="false">
+        <Description
+                textidentifier="afflictiondescription.neuraldisconnect"
+                minstrength="0"
+                maxstrength="50"/>
+        <Effect
+                minstrength="0"
+                maxstrength="50"
+                multiplybymaxvitality="true"
+                minvitalitydecrease="0"
+                maxvitalitydecrease="0.4"
+                strengthchange="0">
+            <StatValue
+                    stattype="ElectricalSkillBonus"
+                    minvalue="0"
+                    maxvalue="-20"/>
+            <StatValue
+                    stattype="MechanicalSkillBonus"
+                    minvalue="0"
+                    maxvalue="-20"/>
+            <StatValue
+                    stattype="MedicalSkillBonus"
+                    minvalue="0"
+                    maxvalue="-20"/>
+            <StatValue
+                    stattype="WeaponsSkillBonus"
+                    minvalue="0"
+                    maxvalue="-20"/>
+            <MinSpeedMultiplier>0.6</MinSpeedMultiplier>
+            <MaxSpeedMultiplier>0.4</MaxSpeedMultiplier>
+            <MinScreenDistort>0</MinScreenDistort>
+            <MaxScreenDistort>0.1</MaxScreenDistort>
+        </Effect>
+        <Icon texture="%ModDir%/Content/UI/IconsAtlas.png" sourcerect="256,128,128,128" color="150,150,255,255" origin="0,0"/>
+    </Affliction>
+</Afflictions>

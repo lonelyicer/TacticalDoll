@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Simplified Chinese" nowhitespace="false" translatedname="中文（简体）">
+    <!--  Jobs  -->
+    <jobname.tacticaldoll>战术人形</jobname.tacticaldoll>
+    <jobdescription.captain>战术人形，也称为 T-Doll，是指适合野外作战的人形。</jobdescription.captain>
+    <talentname.tacticaldoll>战术人形</talentname.tacticaldoll>
+    <talentdescription.tacticaldoll>显然，你是一位战术人形。 你的身体并不遵循人类的生理结构。你可以承受深达 3000 米 的水压，不会流血，也无需呼吸。画皮寄生虫无法感染你的机体。 但请注意，EMP 会对你的系统造成严重破坏。</talentdescription.tacticaldoll>
+    <afflictiondescription.tacticaldoll>采用非生物系统的合成人形构造体。可承受3000米深度的水压。不会出血且无需氧气。与人类医疗手段不兼容。易受电磁干扰影响。</afflictiondescription.tacticaldoll>
+    <!--  Afflictions  -->
+    <afflictionName.surfacetissuedamage>表层组织损伤</afflictionName.surfacetissuedamage>
+    <afflictiondescription.surfacetissuedamage.low>合成外层轻微受损，表面有些许瑕疵。</afflictiondescription.surfacetissuedamage.low>
+    <afflictiondescription.surfacetissuedamage>合成组织严重受损，可见明显撕裂和液体泄漏，需要修复。</afflictiondescription.surfacetissuedamage>
+    <afflictionCauseOfDeath.surfacetissuedamage>死于大面积表层损伤</afflictionCauseOfDeath.surfacetissuedamage>
+    <afflictionCauseOfDeathSelf.surfacetissuedamage>你的合成外层遭受了致命损伤。</afflictionCauseOfDeathSelf.surfacetissuedamage>
+    <afflictionName.structuraldamage>结构损伤</afflictionName.structuraldamage>
+    <afflictiondescription.structuraldamage.low>内部框架检测到轻微应力裂纹，行动能力略有下降。</afflictiondescription.structuraldamage.low>
+    <afflictiondescription.structuraldamage>内部结构严重受损，框架完整性受到威胁，运动功能大幅下降。</afflictiondescription.structuraldamage>
+    <afflictionCauseOfDeath.structuraldamage>死于结构严重受损</afflictionCauseOfDeath.structuraldamage>
+    <afflictionCauseOfDeathSelf.structuraldamage>你的核心结构严重受损。</afflictionCauseOfDeathSelf.structuraldamage>
+    <afflictionName.empdisruption>EMP干扰</afflictionName.empdisruption>
+    <afflictiondescription.empdisruption.low>检测到轻微电磁干扰，处理速度略有延迟。</afflictiondescription.empdisruption.low>
+    <afflictiondescription.empdisruption.medium>中度EMP干扰正在影响内部系统，技能处理和运动控制能力下降。</afflictiondescription.empdisruption.medium>
+    <afflictiondescription.empdisruption>严重电磁干扰，关键系统发生故障。</afflictiondescription.empdisruption>
+    <afflictionName.neuraldisconnect>心智断连</afflictionName.neuraldisconnect>
+    <afflictiondescription.neuraldisconnect>心智核心缺失导致的系统不稳定，战斗能力和移动速度大幅降低。</afflictiondescription.neuraldisconnect>
+    <afflictionName.basicbattlecontract>基础战斗协议</afflictionName.basicbattlecontract>
+    <afflictiondescription.basicbattlecontract>增强战术人形的战斗能力。</afflictiondescription.basicbattlecontract>
+    <!-- Items -->
+    <entityname.bodymaintenanceliquid>躯体维护液</entityname.bodymaintenanceliquid>
+    <entitydescription.bodymaintenanceliquid>一种专门设计用于修复战术人形表面组织损伤的合成液体。直接涂抹于受损区域可获得最佳效果。</entitydescription.bodymaintenanceliquid>
+    <entityname.repairkit>修复套件</entityname.repairkit>
+    <entitydescription.repairkit>一种包含纳米机器的高级修复套件，可修复战术人形的内部结构损伤。纳米机器会扩散至全身，逐步修复受损部件。</entitydescription.repairkit>
+    <entityname.neuralcore>心智核心</entityname.neuralcore>
+    <entitydescription.neuralcore>战术人形的核心处理器，允许战术人形加载战斗协议并增强其战斗能力。</entitydescription.neuralcore>
+    <entityname.basicbattlecontract>基础战斗协议</entityname.basicbattlecontract>
+    <entitydescription.basicbattlecontract>一种基础协议，当加载到心智核心中时可增强战术人形的战斗能力。</entitydescription.basicbattlecontract>
+</infotexts>

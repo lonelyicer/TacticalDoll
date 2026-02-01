@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+    <Item
+            name=""
+            identifier="neuralcore"
+            scale="0.4"
+            category="Equipment"
+            tags="smallitem,geneticdevice"
+            description=""
+            cargocontaineridentifier="metalcrate"
+            impactsoundtag="impact_metal_light">
+        <PreferredContainer primary="medcab" secondary="medcab"/>
+        <PreferredContainer secondary="abandonedmedcab,piratemedcab,wreckmedcab,outpostmedcab,researchcontainer" spawnprobability="0.02"/>
+        <Price baseprice="500" minleveldifficulty="15">
+            <Price storeidentifier="merchantresearch"/>
+            <Price storeidentifier="merchantcity" sold="false"/>
+            <Price storeidentifier="merchantmedical"/>
+        </Price>
+        <Deconstruct time="10">
+            <Item identifier="titaniumaluminiumalloy"/>
+            <Item identifier="fpgacircuit" amount="2"/>
+            <Item identifier="physicorium"/>
+            <Item identifier="silicon"/>
+        </Deconstruct>
+        <Fabricate suitablefabricators="fabricator" requiredtime="10">
+            <RequiredSkill identifier="mechanical" level="50" />
+            <RequiredItem identifier="titaniumaluminiumalloy" amount="2"/>
+            <RequiredItem identifier="fpgacircuit" amount="2"/>
+            <RequiredItem identifier="physicorium" amount="2" />
+            <RequiredItem identifier="silicon" amount="2" />
+        </Fabricate>
+        <InventoryIcon
+                texture="%ModDir%/Content/Items/Genetic/GeneticAtlas.png"
+                sourcerect="0,0,64,64"
+                origin="0.5,0.5"/>
+        <Sprite
+                name="Headset"
+                texture="%ModDir%/Content/Items/Genetic/GeneticAtlas.png"
+                depth="0.6"
+                sourcerect="0,0,64,64"
+                origin="0.5,0.5"/>
+        <Body radius="15" width="45" density="25"/>
+        <ItemContainer capacity="3" maxstacksize="1" autoinject="true" autoinjectthreshold="Infinity" allowswappingcontaineditems="false">
+            <Containable items="contractmaterial"/>
+        </ItemContainer>
+        <Wearable limbtype="Head" slots="Any,HealthInterface" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+            <sprite
+                    name="Neural Core Wearable"
+                    texture="%ModDir%/Content/Items/Genetic/GeneticAtlas.png"
+                    limb="Head"
+                    hidelimb="false"
+                    inheritlimbdepth="true"
+                    inheritscale="true"
+                    ignorelimbscale="true"
+                    scale="0.5"
+                    hideotherwearables="false"
+                    sourcerect="0,64,64,64"
+                    origin="0.6,0.0" />
+        </Wearable>
+    </Item>
+
+    <Item
+            name=""
+            identifier="basicbattlecontract"
+            description="A basic contract material that enhances tactical doll combat capabilities when loaded into a neural core."
+            category="Material"
+            tags="smallitem,contractmaterial"
+            cargocontaineridentifier="metalcrate"
+            impactsoundtag="impact_paper"
+            scale="0.3">
+        <PreferredContainer primary="medcab" secondary="abandonedmedcab,piratemedcab,wreckmedcab,outpostmedcab"/>
+        <PreferredContainer secondary="researchcontainer" spawnprobability="0.05"/>
+        <Deconstruct time="5">
+            <Item identifier="fpgacircuit" amount="1"/>
+            <Item identifier="plastic" amount="1"/>
+        </Deconstruct>
+        <Fabricate suitablefabricators="fabricator" requiredtime="8">
+            <RequiredSkill identifier="mechanical" level="30" />
+            <RequiredItem identifier="fpgacircuit" amount="3"/>
+            <RequiredItem identifier="plastic" amount="2"/>
+            <RequiredItem identifier="combatstimulantsyringe" amount="1"/>
+        </Fabricate>
+        <InventoryIcon
+                texture="%ModDir%/Content/Items/Genetic/GeneticAtlas.png"
+                sourcerect="64,0,64,64"
+                origin="0.5,0.5"/>
+        <Sprite
+                name="Basic Battle Contract"
+                texture="%ModDir%/Content/Items/Genetic/GeneticAtlas.png"
+                depth="0.6"
+                sourcerect="64,0,64,64"
+                origin="0.5,0.5"/>
+        <Body
+                radius="10"
+                width="30"
+                density="15"/>
+        <Holdable handle1="0,0" slots="Any"/>
+        <GeneticMaterial effect="basicbattlecontract"/>
+    </Item>
+</Items>

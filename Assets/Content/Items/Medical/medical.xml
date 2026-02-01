@@ -1,0 +1,232 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+    <BodyMaintenanceLiquid
+            name=""
+            identifier="bodymaintenanceliquid"
+            category="Medical"
+            Tags="smallitem,medical"
+            maxstacksize="8"
+            maxstacksizecharacterinventory="1"
+            MaxStackSizeHoldableOrWearableInventory="1"
+            cargocontaineridentifier="mediccrate"
+            description=""
+            useinhealthinterface="true"
+            scale="0.7"
+            impactsoundtag="impact_metal_light"
+            RequireAimToUse="True">
+        <PreferredContainer primary="medcab" secondary="medcontainer"/>
+        <PreferredContainer
+                secondary="wreckmedcab,abandonedmedcab,piratemedcab"
+                amount="1"
+                spawnprobability="0.2"/>
+        <PreferredContainer
+                secondary="outpostmedcab"
+                amount="1"
+                spawnprobability="0.15"/>
+        <Price baseprice="390">
+            <Price storeidentifier="merchantoutpost" minavailable="4"/>
+            <Price storeidentifier="merchantcity" minavailable="6"/>
+            <Price
+                    storeidentifier="merchantresearch" 
+                    multiplier="1.25" 
+                    minavailable="1"/>
+            <Price
+                    storeidentifier="merchantmilitary" 
+                    multiplier="1.25" 
+                    minavailable="2"/>
+            <Price 
+                    storeidentifier="merchantmine" 
+                    multiplier="1.25" 
+                    minavailable="2"/>
+            <Price 
+                    storeidentifier="merchantengineering" 
+                    minavailable="4" 
+                    multiplier="0.9"/>
+        </Price>
+        <Fabricate
+                suitablefabricators="medicalfabricator"
+                requiredtime="40"
+                amount="1">
+            <RequiredSkill identifier="mechanical" level="45"/>
+            <RequiredItem identifier="elastin" amount="2"/>
+            <RequiredItem identifier="organicfiber" amount="1"/>
+            <RequiredItem identifier="rubber" amount="1"/>
+        </Fabricate>
+        <Deconstruct time="15">
+            <Item identifier="elastin"/>
+        </Deconstruct>
+        <InventoryIcon
+                texture="%ModDir%/Content/Items/Medical/MedicalAtlas.png"
+                sourcerect="0,0,64,64"
+                origin="0.5,0.5"/>
+        <Sprite
+                texture="%ModDir%/Content/Items/Medical/MedicalAtlas.png"
+                sourcerect="0,64,32,32"
+                depth="0.6"
+                origin="0.5,0.5"/>
+        <Body
+                width="60"
+                height="20"
+                density="12"/>
+        <SuitableTreatment identifier="surfacetissuedamage" suitability="80"/>
+        <MeleeWeapon
+                canBeCombined="true"
+                removeOnCombined="true"
+                slots="Any,RightHand,LeftHand"
+                aimpos="40,5"
+                handle1="0,0"
+                holdangle="10"
+                reload="1.0"
+                msg="ItemMsgPickUpSelect"
+                HitOnlyCharacters="true">
+            <RequiredSkill identifier="mechanical" level="50"/>
+            <StatusEffect
+                    type="OnUse"
+                    target="This"
+                    Condition="-12.5">
+                <Sound file="Content/Items/Medical/Bandage1.ogg" range="500"/>
+                <Sound file="Content/Items/Medical/Bandage2.ogg" range="500"/>
+            </StatusEffect>
+            <StatusEffect
+                    type="OnSuccess"
+                    target="This, Limb"
+                    duration="2.0">
+                <ReduceAffliction identifier="surfacetissuedamage" amount="40"/>
+            </StatusEffect>
+            <StatusEffect
+                    type="OnFailure"
+                    target="This, Limb"
+                    duration="2.0">
+                <ReduceAffliction identifier="surfacetissuedamage" amount="25"/>
+            </StatusEffect>
+            <StatusEffect type="OnFailure" target="This, Limb">
+                <ReduceAffliction identifier="surfacetissuedamage" amount="10"/>
+            </StatusEffect>
+            <StatusEffect type="OnBroken" target="This">
+                <Remove/>
+            </StatusEffect>
+        </MeleeWeapon>
+        <SkillRequirementHint identifier="mechanical" level="50"/>
+    </BodyMaintenanceLiquid>
+
+    <RepairKit
+            name=""
+            identifier="repairkit"
+            category="Medical"
+            Tags="smallitem,medical"
+            maxstacksize="8"
+            maxstacksizecharacterinventory="1"
+            MaxStackSizeHoldableOrWearableInventory="1"
+            cargocontaineridentifier="mediccrate"
+            description=""
+            useinhealthinterface="true"
+            scale="0.7"
+            impactsoundtag="impact_metal_light"
+            RequireAimToUse="True">
+        <PreferredContainer primary="medcab" secondary="medcontainer"/>
+        <PreferredContainer
+                secondary="wreckmedcab,abandonedmedcab,piratemedcab"
+                amount="1"
+                spawnprobability="0.15"/>
+        <PreferredContainer
+                secondary="outpostmedcab"
+                amount="1"
+                spawnprobability="0.1"/>
+        <Price baseprice="680">
+            <Price storeidentifier="merchantoutpost" minavailable="4"/>
+            <Price storeidentifier="merchantcity" minavailable="6"/>
+            <Price
+                    storeidentifier="merchantresearch"
+                    multiplier="1.25"
+                    minavailable="1"/>
+            <Price
+                    storeidentifier="merchantmilitary"
+                    multiplier="1.25"
+                    minavailable="2"/>
+            <Price
+                    storeidentifier="merchantmine"
+                    multiplier="1.25"
+                    minavailable="2"/>
+            <Price
+                    storeidentifier="merchantengineering"
+                    minavailable="4"
+                    multiplier="0.9"/>
+        </Price>
+        <Fabricate
+                suitablefabricators="medicalfabricator"
+                requiredtime="50"
+                amount="1">
+            <RequiredSkill identifier="mechanical" level="55"/>
+            <RequiredItem identifier="elastin" amount="1"/>
+            <RequiredItem identifier="fpgacircuit" amount="1"/>
+            <RequiredItem identifier="titaniumaluminiumalloy" amount="2"/>
+        </Fabricate>
+        <Deconstruct time="20">
+            <Item identifier="steel"/>
+        </Deconstruct>
+        <InventoryIcon
+                texture="%ModDir%/Content/Items/Medical/MedicalAtlas.png"
+                sourcerect="64,0,64,64"
+                origin="0.5,0.5"/>
+        <Sprite
+                texture="%ModDir%/Content/Items/Medical/MedicalAtlas.png"
+                sourcerect="64,64,64,64"
+                depth="0.6"
+                origin="0.5,0.5"/>
+        <Body
+                width="90"
+                height="60"
+                density="20"/>
+        <SuitableTreatment identifier="structuraldamage" suitability="90"/>
+        <MeleeWeapon
+                canBeCombined="true"
+                removeOnCombined="true"
+                slots="Any,RightHand,LeftHand"
+                aimpos="45,10"
+                handle1="0,18"
+                holdangle="90"
+                reload="1.0"
+                msg="ItemMsgPickUpSelect"
+                HitOnlyCharacters="true">
+            <RequiredSkill identifier="mechanical" level="60"/>
+            <StatusEffect
+                    type="OnUse"
+                    target="This"
+                    Condition="-12.5">
+                <Sound file="Content/Items/Medical/Syringe.ogg" range="500"/>
+            </StatusEffect>
+            <StatusEffect
+                    type="OnSuccess"
+                    target="This, Character"
+                    duration="20.0"
+                    interval="1.0">
+                <ReduceAffliction identifier="structuraldamage" amount="3"/>
+            </StatusEffect>
+            <StatusEffect
+                    type="OnSuccess"
+                    target="This, Limb"
+                    duration="20.0"
+                    interval="1.0">
+                <ReduceAffliction identifier="structuraldamage" amount="1"/>
+            </StatusEffect>
+            <StatusEffect
+                    type="OnFailure"
+                    target="This, Character"
+                    duration="15.0"
+                    interval="1.0">
+                <ReduceAffliction identifier="structuraldamage" amount="1.5"/>
+            </StatusEffect>
+            <StatusEffect
+                    type="OnFailure"
+                    target="This, Limb"
+                    duration="15.0"
+                    interval="1.0">
+                <ReduceAffliction identifier="structuraldamage" amount="0.5"/>
+            </StatusEffect>
+            <StatusEffect type="OnBroken" target="This">
+                <Remove/>
+            </StatusEffect>
+        </MeleeWeapon>
+        <SkillRequirementHint identifier="mechanical" level="60"/>
+    </RepairKit>
+</Items>
